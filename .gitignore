@@ -1,0 +1,72 @@
+﻿# JetBrains / Rider
+.idea/
+*.sln.iml
+*.suo
+*.user
+*.userosscache
+*.rsuser
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Dd]ist/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.nupkg
+*.snupkg
+
+# NuGet
+packages/
+.nuget/
+project.assets.json
+project.nuget.cache
+
+# Test results
+TestResults/
+*.trx
+coverage/
+.coverage
+
+# Generated files
+Generated/
+GeneratedFiles/
+*.generated.cs
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+
+# JetBrains
+_ReSharper*/
+*.[Rr]e[Ss]harper*
+*.DotSettings.user
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# User-specific project files
+*.user
+*.suo

@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="catlab\resources\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.ClearScript.V8" Version="7.5.1" />
+        <PackageReference Include="Microsoft.ClearScript.V8.Native.win-x64" Version="7.5.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="dist\Newtonsoft.Json.dll" />
+      <None Remove="dist\ClearScriptV8.win-x64.dll" />
+      <None Remove="dist\CatLab.pdb" />
+      <None Remove="dist\CatLab.deps.json" />
+      <None Remove="dist\CatLab.runtimeconfig.json" />
+      <None Remove="dist\ClearScript.Core.dll" />
+      <None Remove="dist\ClearScript.V8.dll" />
+      <None Remove="dist\ClearScript.V8.ICUData.dll" />
+      <None Remove="dist\CatLab.dll" />
+    </ItemGroup>
+
+</Project>
